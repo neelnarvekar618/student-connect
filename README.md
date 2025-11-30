@@ -1,73 +1,176 @@
-# Welcome to your Lovable project
+🎓 Student Connecty App
+A College Social & Study Collaboration Platform
 
-## Project info
+Developed by: Nilkanth Chandrakant Narvekar (Neel)
 
-**URL**: https://lovable.dev/projects/43796e99-1504-44f4-85d8-e2963b2b5a28
+🌟 Overview
 
-## How can I edit this code?
+Student Connecty is a modern web application designed for college students to connect, collaborate, and share updates.
+It works like a mini social platform where students can:
 
-There are several ways of editing your application.
+Chat with each other
 
-**Use Lovable**
+Post stories & updates
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/43796e99-1504-44f4-85d8-e2963b2b5a28) and start prompting.
+Create private study rooms
 
-Changes made via Lovable will be committed automatically to this repo.
+Share academic resources
 
-**Use your preferred IDE**
+Follow & connect with others
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+The UI is built with a light pink, white, and soft blue theme for a clean and aesthetic experience.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+🚀 Features
+👥 User Profiles
 
-Follow these steps:
+Student registration/logins
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+Profile picture, bio, and details
+
+View follower / following lists
+
+💬 Messaging System
+
+One–on–one chat
+
+Group chats for study rooms
+
+Live typing indication (optional)
+
+🧑‍🤝‍🧑 Study Rooms
+
+Create private study groups
+
+Add/remove members
+
+Chat, share notes, files, links
+
+📸 Stories / Posts
+
+Students can upload photos, text, and short updates
+
+Stories visible only to followers
+
+Like/comment interactions
+
+🔍 Search
+
+Search for students by name, class, interests
+
+⚙️ Admin Panel (Optional if added later)
+
+Approve users
+
+Manage posts / announcements
+
+Department notices
+
+🎨 Custom Theme
+
+Aesthetic student-friendly colors:
+
+Light Pink #FDE2F3
+
+White #FFFFFF
+
+Soft Blue #A7C7E7
+
+
+
+🏠 Home Page
+
+👤 Profile Page
+
+💬 Chat Interface
+
+🧑‍🤝‍🧑 Study Rooms
+
+📸 Stories
+
+🛠 Tech Stack
+Frontend
+
+React + TypeScript
+
+Vite
+
+Tailwind CSS
+
+shadcn/ui
+
+Zustand or Redux (state management)
+
+Firebase / Socket.io / Custom backend (for chat, optional)
+
+Backend (Optional if added later)
+
+Node.js + Express
+
+MongoDB + Mongoose
+
+JWT Authentication
+
+⚙️ Installation & Setup
+1️⃣ Clone the Project
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+2️⃣ Navigate into the project
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+3️⃣ Install Dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+4️⃣ Start the Development Server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+5️⃣ Build for Production
+npm run build
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+📁 Project Structure
+src/
+ ├─ components/
+ ├─ pages/
+ ├─ hooks/
+ ├─ context/
+ ├─ assets/
+ ├─ styles/
+ ├─ lib/
+ └─ App.tsx
 
-**Use GitHub Codespaces**
+🔐 Environment Variables
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Create a .env file:
 
-## What technologies are used for this project?
+VITE_API_URL=<backend_url_if_any>
+VITE_FIREBASE_KEY=<if_using_firebase>
 
-This project is built with:
+🧪 Tests (Optional)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+You can add:
 
-## How can I deploy this project?
+Unit tests with Jest
 
-Simply open [Lovable](https://lovable.dev/projects/43796e99-1504-44f4-85d8-e2963b2b5a28) and click on Share -> Publish.
+Component tests with React Testing Library
 
-## Can I connect a custom domain to my Lovable project?
+📌 Future Enhancements
 
-Yes, you can!
+AI-based study partner suggestions
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Department-level announcements
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Video chat in study rooms
+
+Events & workshops calendar
+
+Notes marketplace
+
+Student achievements badges
+
+👨‍💻 Author
+
+👤 Name: Nilkanth Chandrakant Narvekar (Neel)
+🎓 Branch: Computer Engineering
+📍 College: Yashwantrao Bhonsle Institute of Technology
+📧 Email: (Add your email if you want)
+
+⭐ If you like this project, don’t forget to star the repo!
